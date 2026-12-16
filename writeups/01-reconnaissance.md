@@ -32,7 +32,7 @@ nmap -Pn -sC -sV -p "\$PORTS" -oA nmap_detailed 192.168.56.10 192.168.56.11 192.
 
 ---
 
-## 4. Key Security Observations & Next Steps
+## 4. Key Security Observations
 
 1. **SMB Signing Disabled on Member Server (`192.168.56.22`):**
    * While both Domain Controllers (`DC01` and `DC02`) enforce SMB message signing (`Message signing enabled and required`), `CASTELBLACK` (`192.168.56.22`) has signing enabled **but not required**.
