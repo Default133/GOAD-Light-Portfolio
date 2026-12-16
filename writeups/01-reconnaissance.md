@@ -1,7 +1,7 @@
 # Phase 1: Host & Service Reconnaissance
 
 ## 1. Objective
-Map the network attack surface across the three **GOAD-Light** target hosts (`192.168.56.10`, `192.168.56.11`, and `192.168.56.22`) by identifying all open TCP ports, running services, OS build versions, domain structures, and SMB signing configurations.
+Map the network attack surface across the three **GOAD-Light** target hosts (`192.168.56.10`, `192.168.56.11` and `192.168.56.22`) by identifying all open TCP ports, running services, OS build versions, domain structures and SMB signing configurations.
 
 ---
 
