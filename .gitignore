@@ -1,0 +1,7 @@
+*.ccache
+*.kirbi
+*.ntds
+*.dit
+*hashes.txt
+loot/
+.DS_Store
